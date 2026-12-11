@@ -1,0 +1,208 @@
+%-------------------------
+% Based off of: https://github.com/jakegut/resume
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage[dvipsnames]{xcolor}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+% \pagestyle{fancy}
+% \fancyhf{} % clear all header and footer fields
+% \fancyfoot{}
+% \renewcommand{\headrulewidth}{0pt}
+% \renewcommand{\footrulewidth}{0pt}
+% \setlength{\footskip}{5pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\textcolor{MidnightBlue}{#1}} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[4]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small\textcolor{MidnightBlue}{\textbf{#1}} (\link{#2}{#3}) & #4 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\link}[2]{\href{#1}{\textcolor{blue}{\underline{#2}}}}
+\newcommand{\resumeProjectHeadingNoLink}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small\textcolor{MidnightBlue}{\textbf{#1}} & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\begin{document}
+\begin{center}
+    \textbf{\Huge Liheng Cao} \\ \vspace{1pt}
+    \link{https://linkedin.com/in/lihengcao}{linkedin.com/in/lihengcao} $|$
+    \link{https://github.com/lihengcao}{github.com/lihengcao} $|$
+    \link{https://lihengcao.github.io}{Personal Website}
+\end{center}
+
+% EXPERIENCE
+\section{Experience}
+\resumeSubHeadingListStart       
+    \resumeSubheading{Alphabet - Google}{09/2024 -- Present}{Software Engineer on Capacity}{New York, NY}
+        \resumeItemListStart
+            \resumeItem{Forecast capacity of Google, including Cloud}
+            \resumeItem{Tech Lead on Capacity Management Forecasting subteam}
+        \resumeItemListEnd
+
+    \resumeSubheading{Stealth Startup}{05/2024 -- 09/2024}{Cofounder}{New York, NY}
+        \resumeItemListStart
+            \resumeItem{Health space - Gave it a shot, but didn't work out}
+        \resumeItemListEnd
+
+    \resumeSubheading{Meta - Facebook}{08/2022 -- 02/2024}{Software Engineer on Facebook Feed}{Seattle, WA}
+        \resumeItemListStart
+            \resumeItem{Efficiency: Saved \textbf{\$2M} in one half from CPU wins across various projects by ideating, optimizing, and experimenting.}
+            \resumeItem{Reliability: Designed, implemented, \& deployed an automatic throttling platform across Feed to \textbf{auto-mitigate an entire class of reliability regressions}, preventing overnight pages.}
+            \resumeItem{Augmented internal tools to simplify workflows and  increase developer velocity for identifying efficiency wins.}
+            \resumeItem{In a \textbf{tier 1 oncall}, prevented major site uptime outages, user experience, and revenue regressions by live debugging.}
+        \resumeItemListEnd
+
+    \resumeSubheading{Machines in Motion Lab @ NYU Tandon}{06/2021 -- 05/ 2022}{Undergraduate Research Assistant}{Brooklyn, NY}
+        \resumeItemListStart
+            \resumeItem{Contributed to research for \textbf{contact detection for legged locomotion} and \textbf{path integral for policy improvement}}
+            \resumeItem{Assembled, tested, and repaired robots for \textbf{research and teaching}}
+            \resumeItem{Developed \textbf{Python/C++ bindings} for IMU sensor, and modified USB driver and serial reader code}
+            \resumeItem{Operated Vicon motion tracking system and integrated with robot motion}
+        \resumeItemListEnd
+      
+    \resumeSubheading{RoboSub VIP Team @ NYU Tandon}{08/2021 -- 05/2022}{Software Team Lead}{Brooklyn, NY}
+        \resumeItemListStart
+            \resumeItem{Assigned tasks and \textbf{supervised team members} in motor control, vision, task planning, and localization}
+            \resumeItem{As inaugural software lead, researched relevant topics and trained team, establishing the foundational processes and practices.}
+            \resumeItem{Developed the vision and task planning of the robot to allow autonomy during the competition}
+        \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% EDUCATION
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading{New York University, Courant Institute (Graduate School of Arts and Science)}{New York, New York}{Master of Science in Computer Science}{01/2026 -- Present}
+    \resumeSubheading{Cornell Tech}{New York, New York}{Master of Engineering in Computer Science, No Degree (transfer)}{09/2026 -- 12/2026}
+    \resumeSubheading{New York University, Tandon School of Engineering}{Brooklyn, New York}{Bachelor of Science in Computer Science, Minor in Mathematics, Magna Cum Laude, Graduated in 3 years}{09/2019 -- 05/2022}
+\resumeSubHeadingListEnd
+
+% PROJECTS
+\section{Select Projects | More on \texorpdfstring{\link{https://github.com/lihengcao}{GitHub}}{GitHub} and \texorpdfstring{\link{https://lihengcao.github.io}{Personal website}}{Personal website}}
+\resumeSubHeadingListStart
+    \resumeProjectHeading{WIP: Semantic-Aware 3D-Grounded Floorplan Localization}{https://github.com/lihengcao/Cs-5787-Project-Semantic-Localization/}{repo}{}
+        \resumeItemListStart
+            \resumeItem{Building on top of \link{https://cornell-vailab.github.io/SceneAligner/}{SceneAligner (NeurIPS 2026)}}
+            \resumeItem{Adding a reliability aware  adapter that uses SAM 3 to incorporate semantic cues for floorplan matching}
+            \resumeItem{Preprint pending}
+        \resumeItemListEnd
+        
+    \resumeProjectHeading{Static Site/Blog Generator}{https://github.com/lihengcao/static-site-generator/}{repo}{}
+        \resumeItemListStart
+            \resumeItem{\link{https://lihengcao.github.io/blog/}{My mini blog} is generated using this}
+            \resumeItem{Initially used Jekyll, but didn't like it, so thought it would be cool to write my own}
+            \resumeItem{Less features, but much easier to customize looks and behavior to my taste}
+        \resumeItemListEnd
+        
+    \resumeProjectHeading{Character recognition neural network in the browser}{https://lihengcao.github.io/ocr-browser/}{demo}{}
+        \resumeItemListStart
+            \resumeItem{Trained my own convolutional neural network using Pytorch on the EMNIST dataset}
+            \resumeItem{Set up a no backend website to demo the model with a mouse cursor drawing.}
+            \resumeItem{No backend! It's a static site! Everything runs on your browser.}
+        \resumeItemListEnd
+    
+    \resumeProjectHeading{Cost Splitter App}{https://lihengcao.github.io/cost-splitter}{demo}{}
+        \resumeItemListStart
+            \resumeItem{Built a Cost Splitter app from scratch using basic web dev. for my roommates}
+            \resumeItem{Receives name, price, and people to split amongst and outputs how much each person pays}
+            \resumeItem{Allows friends and family to split group grocery runs at Costco and restaurants}
+        \resumeItemListEnd
+
+    \resumeProjectHeading{SCUDEM V 2020 Differential Equations Modelling Competition}{https://github.com/lihengcao/scudem_animation}{repo}{}
+        \resumeItemListStart
+            \resumeItem{Modeled and animated the physics of a bird spinning around on a bicycle wheel in a team of 3}
+            \resumeItem{Scored the highest score (4.875/5, tied for first) out of 180 other teams}
+        \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------Other/SKILLS-----------
+% \section{Key Skills}
+% \textbf{Languages:} Python, C++, PHP, HTML, CSS, JavaScript, Rust, Golang, PyTorch, SQL \\
+% \textbf{Topics:} Software Engineering, Performance Optimization, Reliability, Efficiency, Latency, Machine Learning, Parallel and Distributed Systems, Robotics, Networking, Forecasting, Modeling
+
+\end{document}
